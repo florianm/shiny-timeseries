@@ -1,3 +1,5 @@
+
+
 # Univariate timeseries visualisation
 
 `shiny-timeseries` is a visualisation tool for univariate timeseries data.
@@ -38,7 +40,7 @@ using selected columns as x-axis, y-axis, and optionally a grouping variable.
 Underneath, the R code to reproduce the graph is shown.
 
 For the x-axis, all valid date variables are offered; for the y-axis, all valid
-numerical variables are offerend; for the grouping variable, all valid character
+numerical variables are offered; for the grouping variable, all valid character
 variables are offered.
 For each variable, the first one occurring in the data is initially selected.
 
@@ -54,4 +56,3 @@ the first one of each is selected initially.
 A detailed help is given in the third tab, "Learn more". The help refers to the
 internal Wiki at the Department of Parks and Wildlife for in-depth governance
 on data formats and structure.
-
